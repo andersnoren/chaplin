@@ -708,6 +708,11 @@ endif;
 if ( ! function_exists( 'chaplin_block_editor_styles' ) ) :
 	function chaplin_block_editor_styles() {
 
+		// Only load in the editor. Hooked to enqueue_block_assets so the styles reach the iframed editor canvas.
+		if ( ! is_admin() ) {
+			return;
+		}
+
 		$css_dependencies = array();
 
 		// Retrieve and enqueue the URL for Google Fonts
@@ -725,7 +730,7 @@ if ( ! function_exists( 'chaplin_block_editor_styles' ) ) :
 		wp_add_inline_style( 'chaplin_block_editor_styles', Chaplin_Custom_CSS::get_customizer_css( 'block-editor' ) );
 
 	}
-	add_action( 'enqueue_block_editor_assets', 'chaplin_block_editor_styles', 1, 1 );
+	add_action( 'enqueue_block_assets', 'chaplin_block_editor_styles', 1, 1 );
 endif;
 
 

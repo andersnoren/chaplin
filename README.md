@@ -29,4 +29,4 @@ Do you want to support the continued development of Chaplin? You can send me a P
 
 ## Resources
 - [About Chaplin](https://andersnoren.se/teman/chaplin-wordpress-theme/)
-- [Chaplin demo site](https://andersnoren.se/themes/chaplin/)
+- [Chaplin demo site](https://chaplin.andersnoren.se)

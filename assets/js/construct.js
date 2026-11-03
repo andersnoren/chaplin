@@ -216,9 +216,9 @@ chaplin.toggles = {
 					var $focusElement = $( $toggle.data( 'set-focus' ) );
 					if ( $focusElement.length ) {
 						if ( $toggle.is( '.active' ) ) {
-							$focusElement.focus();
+							$focusElement.trigger( 'focus' );
 						} else {
-							$focusElement.blur();
+							$focusElement.trigger( 'blur' );
 						}
 					}
 				}
@@ -288,7 +288,7 @@ chaplin.toggles = {
 	// Close toggle on escape key press
 	untoggleOnEscapeKeyPress: function() {
 
-		$doc.keyup( function( e ) {
+		$doc.on( 'keyup', function( e ) {
 			if ( e.key === "Escape" ) {
 
 				$( '*[data-untoggle-on-escape].active' ).each( function() {
@@ -377,7 +377,7 @@ chaplin.coverModals = {
 	// Close modal on escape key press
 	closeOnEscape: function() {
 
-		$doc.keyup( function( e ) {
+		$doc.on( 'keyup', function( e ) {
 			if ( e.key === "Escape" ) {
 				$( '.cover-modal.active' ).each( function() {
 					chaplin.coverModals.untoggleModal( $( this ) );
@@ -982,11 +982,11 @@ chaplin.focusManagement = {
 		$( 'input, a, button' ).on( 'focus', function() {
 			if ( $( '.menu-modal' ).is( '.active' ) ) {
 				if ( ! $( this ).parents( '.menu-modal' ).length ) {
-					$( '.nav-untoggle' ).focus();
+					$( '.nav-untoggle' ).trigger( 'focus' );
 				}
 			} else if ( $( '.search-modal' ).is( '.active' ) ) {
 				if ( ! $( this ).parents( '.search-modal' ).length ) {
-					$( '.search-modal .search-field' ).focus();
+					$( '.search-modal .search-field' ).trigger( 'focus' );
 				}
 			}
 		} );

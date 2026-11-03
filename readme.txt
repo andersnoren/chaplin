@@ -8,6 +8,13 @@ Stable tag: trunk
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
+A feature-packed and developer friendly theme that gives you full control over the fonts and colors on your site.
+
+
+== Description ==
+
+Chaplin is a feature-packed and developer friendly WordPress theme that gives you full control over the fonts and colors on your site. It is built from the ground-up with the new Block Editor in mind, and makes it easy to create good looking layouts on both posts and pages. This flexibility makes Chaplin suitable for pretty much any type of website, including business sites and portfolios. All of the fonts and colors in the theme can be easily modified within the Customizer, allowing you to create a unique look and feel for your site in less than a minute. All fonts on Google Fonts are supported, and you can choose one of the ten included color schemes or build one from scratch. Any changes you make to the fonts and colors are reflected in the editor styles for both the Block Editor and the Classic Editor, so you always have a good idea of the end result when you create your content. Chaplin also includes a cover template with a hero image (pictured in the screenshot), infinite scroll on archive pages, settings for what post meta to display on archive pages and single posts, custom logo support, two widget areas, a search overlay, full-width templates, a sticky header option, a social menu with icons, author bio, breadcrumbs, a responsive design, a lightweight construction to ensure quick load times, support for Jetpack Portfolio and CoBlocks, child theme friendly code, and much more. Demo: https://chaplin.andersnoren.se
+
 
 == Installation ==
 
@@ -146,6 +153,21 @@ License URI: https://www.gnu.org/licenses/gpl-2.0.html
 5. Select the post meta you want to display in each locations, and click the blue "Publish" button to save your changes.
 
 
+== Frequently Asked Questions ==
+
+= Where can I get support? =
+Post your question in the Chaplin support forum on WordPress.org: https://wordpress.org/support/theme/chaplin/
+
+= Where can I request a feature or report a bug? =
+Open an issue in the Chaplin GitHub repository: https://github.com/andersnoren/chaplin
+
+
+== Copyright ==
+
+Chaplin WordPress Theme, Copyright 2019-2026 Anders Norén
+Chaplin is distributed under the terms of the GNU GPL.
+
+
 == Licenses ==
 
 Merriweather font
@@ -182,6 +204,16 @@ Included as part of:
 
 
 == Changelog ==
+
+Version 2.6.11 (2026-11-03)
+-------------------------
+- Restored the visible focus style on form fields, which was hidden with outline: none.
+- Replaced deprecated jQuery methods (.keyup(), .focus() and .blur()) with .on() and .trigger().
+- Fixed the block editor styles not loading in the iframed editor.
+- Removed the WOFF versions of the Font Awesome files, since all supported browsers use the WOFF2 versions.
+- Updated the demo URL in README.md.
+- Added the Requires at least header to style.css.
+- Added Description, FAQ, Copyright and Upgrade Notice sections to the readme.
 
 Version 2.6.10 (2026-09-17)
 -------------------------
@@ -862,3 +894,9 @@ Version 1.0.1 (2019-07-01)
 Version 1.0.0 (2019-06-31)
 -------------------------
 - Initial version
+
+
+== Upgrade Notice ==
+
+= 2.6.11 =
+Fixes the block editor styles in the iframed editor, and improves keyboard accessibility.
